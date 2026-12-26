@@ -1,0 +1,124 @@
+/* Flat poster colours from the app: yellow page, ink outlines, one red and one blue side. */
+:root {
+  color-scheme: light;
+  --ink: #1c1238;
+  --muted: #3e3163;
+  --yellow: #ffd21f;
+  --paper: #ffffff;
+  --red: #d81e3a;
+  --blue: #1f5bff;
+  --font: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: var(--yellow);
+  color: var(--ink);
+  font: 500 1.0625rem/1.6 var(--font);
+}
+header,
+main,
+footer {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1.5rem 1.25rem;
+}
+header a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  text-decoration: none;
+}
+header img {
+  border-radius: 12px;
+}
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+a:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 4px;
+}
+h1,
+h2 {
+  font-weight: 800;
+  line-height: 1.1;
+  text-wrap: balance;
+  margin: 0;
+}
+h1 {
+  font-size: clamp(2.5rem, 8vw, 4.5rem);
+  letter-spacing: -0.03em;
+  max-width: 14ch;
+}
+p {
+  max-width: 62ch;
+  margin: 0;
+}
+.lead {
+  font-size: 1.25rem;
+  margin: 1.25rem 0 2.5rem;
+}
+.sides {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  border: 4px solid var(--ink);
+  border-radius: 24px;
+  overflow: hidden;
+  color: var(--paper);
+}
+.sides > div {
+  padding: 1.75rem;
+}
+.sides h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+.red {
+  background: var(--red);
+}
+.blue {
+  background: var(--blue);
+}
+.steps {
+  margin: 3rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+}
+.steps h2 {
+  font-size: 1.25rem;
+  margin-bottom: 0.5rem;
+}
+.text {
+  display: grid;
+  gap: 1rem;
+}
+.text h1 {
+  font-size: clamp(2.25rem, 6vw, 3.25rem);
+}
+.text h2 {
+  font-size: 1.375rem;
+  margin-top: 1.25rem;
+}
+.text ul {
+  margin: 0;
+  padding-left: 1.25rem;
+  max-width: 62ch;
+  display: grid;
+  gap: 0.5rem;
+}
+footer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  padding-block: 2.5rem;
+  color: var(--muted);
+}
