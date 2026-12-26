@@ -122,3 +122,16 @@ footer {
   padding-block: 2.5rem;
   color: var(--muted);
 }
+.button {
+  display: inline-block;
+  padding: 0.875rem 1.75rem;
+  border-radius: 999px;
+  background: #5b2eff;
+  color: var(--paper);
+  font-weight: 800;
+  text-decoration: none;
+}
+.code {
+  font-size: 1.5rem;
+  letter-spacing: 0.15em;
+}
